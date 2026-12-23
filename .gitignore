@@ -1,0 +1,27 @@
+# Compiled Java class files
+*.class
+
+# Package / archive files
+*.jar
+*.war
+*.ear
+
+# Local JDK / runtime directories
+oracleJdk-*/
+
+# IDE and editor files
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+bin/
+out/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
